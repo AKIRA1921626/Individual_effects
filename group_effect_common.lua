@@ -115,10 +115,10 @@ end
 --   pack (0: まとめない, 1: 範囲外の文字をまとめる, 2: すべての文字をまとめる)
 function M.execute(config)
     -- ヘルパーモジュールの読み込みを試行
-    local condition, AKIRA_helper = pcall(require, "AKIRA_aviutl2_helper")
+    local condition, AKIRA_helper = pcall(require, "AKIRA_aviutl2_helper_ide_20261128")
     local AKIRA_h = condition and AKIRA_helper or nil
     if not condition then
-        debug_print("AKIRA_aviutl2_helper.luaが同じフォルダに存在しません。")
+        debug_print("AKIRA_aviutl2_helper_ide_20261128.luaが同じフォルダに存在しません。")
     end
 
     -- 個別オブジェクトが有効かを確認
